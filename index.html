@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="pink">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A little scrapbook for Ysza</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="theme" type="button"></button>
+<nav hidden></nav>
+<main><div class="book">
+<section class="page on" data-tab="cover">
+<div class="paper torn center"><h1>hey, ysza!</h1>
+<p>I made somthing for you, its nothing too much or ka pekpekan, just something ive been wanting to share or tell you since the day i made an first move AHHAHAHA</p>
+<figure class="polaroid angel"><img src="images/sonny.png" alt="Sonny Angel"><figcaption>a tiny injel hipper AHAHAHHA</figcaption></figure>
+<button class="btn" data-go="1">open your little surprise</button></div>
+</section>
+
+<section class="page" data-tab="why">
+<div class="paper lined"><h2>so... why did i make this?</h2>
+<p class="hand">to be honest i really dont know where to start, but i guess i just wanted to make something a little different for you ganon, ive been wanting to tell you something and instead of just randomly saying it, i thought na id put a little effort into making something you could actually enjoy ganon like lets be more creative like parang ikaw ganernch since u love making scrapbooks ganon BWAHAHAHHA </p>
+<figure class="sticker angel"><img src="images/sonny.png" alt=""></figure>
+<button class="btn" data-go="2">turn the page</button></div>
+</section>
+
+<section class="page" data-tab="letter">
+<div class="paper letter"><h2>something i’ve been wanting to tell you...</h2>
+<p>okay so ayun i really think na youre very attractive like ngl. theres something about you na it really caught my attention and im not going to pretend your looks werent one of the first thing na i really noticed lang fakak naman talaga beh.</p>
+<p>but i really dont want my interest to stop here there ebriwhere AHAHAHHA i want to know your personality or kung sino kaba BWHAHAHAHA ano mga likes mo and your random thoughts, stories and the little things that make you who you are like pakita mo kung sino ka talaga beh AHHAHAHA</p>
+<p>id love to have an actual conversation with you and just see where things naturally go, like go with the flow ganernch AHAHAHA</p>
+<p>i guess what im really trying to say is that i like you and if youre comfortable with it idlreally love the change to get to know you more. no pressure though. i just wanted you to know </p>
+<figure class="sticker angel"><img src="images/sonny.png" alt=""></figure>
+<button class="btn" data-go="3">next page</button></div>
+</section>
+
+<section class="page" data-tab="music">
+<div class="paper center"><h2>press play, if you want</h2>
+<div class="vinyl big"></div>
+<p class="hand"><span id="song">hulaan mo din kung ano title AHHAHAHAHA</span><br><small id="artist">hulaan mo sino kumanta</small></p>
+<button class="btn play"> play</button>
+<label>Progress<input id="seek" type="range" min="0" max="100" value="0" step="0.1"></label>
+<p><span id="now">0:00</span> / <span id="dur">0:00</span></p>
+<label>Volume<input id="vol" type="range" min="0" max="1" value="0.6" step="0.05"></label>
+<p id="err" hidden>Add a file named music.mp3 next to index.html.</p>
+<button class="btn" data-go="4">one last page</button></div>
+</section>
+
+<section class="page" data-tab="bye">
+<div class="paper letter center"><div class="seal">Y</div><h2>before you go...</h2>
+<p>anyway, ayornch lang naman want ko sabihin sayo and i really dont expect anything from you just because i make u this. like i simple wanted to be honest about how i feel ganon beh</p>
+<p>i really think na youre pretty tsza and id really like to get to know the person behind that pretty face</p>
+<p>but, whatever your response may be, thanks for taking some time to look through this little scrapbook i made for you</p>
+<p class="hand">made with a little courage and a lot of pink and kapekpekan AHHAHAHAHAHAH </p>
+<figure class="sticker angel wave"><img src="images/sonny.png" alt=""></figure>
+<button class="btn" data-go="0">back to the cover</button></div>
+</section>
+</div><div class="turner"><button id="prev" type="button">Previous</button><span id="num"></span><button id="next" type="button">Next</button></div></main>
+<aside id="mini"><div class="vinyl"></div><button class="play" aria-label="Play or pause">Play</button><progress id="bar" max="100" value="0" aria-label="Song progress"></progress></aside>
+<audio id="audio" src="music.mp3" preload="metadata"></audio>
+<script src="script.js"></script>
+</body></html>
